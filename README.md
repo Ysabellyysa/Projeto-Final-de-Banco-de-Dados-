@@ -31,15 +31,14 @@ Projeto-Final-de-Banco-de-Dados-/
 │   ├── test.csv                     418 passageiros sem rótulo
 │   └── gender_submission.csv        exemplo de resposta do Kaggle (não é o rótulo real)
 ├── sql/                             PARTE 1: Banco de Dados (MySQL Workbench)
-│   ├── 01_carga_sem_arquivo.sql     cria o banco e insere os dados (INSERT)
 │   ├── 01_carga.sql                 alternativa com LOAD DATA (exige local_infile)
 │   ├── 02_diagnostico.sql
 │   ├── 03_limpeza.sql
 │   ├── 04_integracao.sql
 │   ├── 05_reducao.sql               cria a visão passageiros_modelo (saída do SQL)
 │   └── 06_validacao.sql
-└── passageiros_modelo.csv       visão final exportada do MySQL
-├── 02_preprocessamento.ipynb   PARTE 2: Python (Google Colab)
+│   └── passageiros_modelo.csv       visão final exportada do MySQL
+├── 02_preprocessamento.ipynb        PARTE 2: Python (Google Colab)
 ├── figures/                         figuras usadas no artigo
 └── submissao.csv                    previsões para o arquivo de teste
 ```
