@@ -38,7 +38,8 @@ Projeto-Final-de-Banco-de-Dados-/
 │   ├── 04_integracao.sql
 │   ├── 05_reducao.sql               cria a visão passageiros_modelo (saída do SQL)
 │   └── 06_validacao.sql
-├── 02_python_preprocessamento_colab.ipynb   PARTE 2: Python (Google Colab)
+└── passageiros_modelo.csv       visão final exportada do MySQL
+├── 02_preprocessamento.ipynb   PARTE 2: Python (Google Colab)
 ├── figures/                         figuras usadas no artigo
 └── submissao.csv                    previsões para o arquivo de teste
 ```
