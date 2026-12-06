@@ -124,6 +124,3 @@ MySQL Workbench · Python 3 · pandas · scikit-learn · Matplotlib · Google Co
 
 Kaggle. *Titanic: Machine Learning from Disaster*. https://www.kaggle.com/competitions/titanic
 
-## Licença
-
-Trabalho acadêmico. Uso livre para fins educacionais.
