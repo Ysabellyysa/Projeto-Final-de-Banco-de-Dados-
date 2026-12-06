@@ -6,7 +6,7 @@ estatístico em **Python (Google Colab)**.
 
 > Projeto Final da disciplina de **Banco de Dados II**, Sistemas de Informação,
 > Universidade Federal de Uberlândia (Campus Monte Carmelo).
-> Marya Ysabella Colatino de Souza · Prof. Igor da Penha Natal.
+> Marya Ysabella Colatino de Souza 
 
 ---
 
