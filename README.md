@@ -12,10 +12,10 @@ estatístico em **Python (Google Colab)**.
 
 ## O que este projeto faz
 
-1. Carrega os três arquivos da base Titanic (Kaggle) em tabelas do **MySQL**, convertendo campos vazios em `NULL`.
+1. Carrega os três arquivos da base Titanic (Kaggle) em tabelas do MySQL, convertendo campos vazios em `NULL`.
 2. **Diagnostica** os problemas dos dados: valores ausentes, tarifas zero, homônimos, títulos embutidos no nome.
-3. **Limpa** os dados em SQL: padroniza títulos (18 grafias → 5), trata tarifa zero e reduz a cabine ao deck.
-4. **Integra** treino e teste e cria atributos de grupo com **funções de janela** (`COUNT(*) OVER (PARTITION BY ...)`).
+3. **Limpa** os dados em SQL: padroniza títulos, trata tarifa zero e reduz a cabine ao deck.
+4. **Integra** treino e teste e cria atributos de grupo com funções de janela (`COUNT(*) OVER (PARTITION BY ...)`).
 5. **Reduz** atributos de pouco valor e entrega a visão final `passageiros_modelo`.
 6. No **Python**, imputa ausentes, transforma, codifica, aplica PCA e mede o efeito de cada etapa
    com o mesmo classificador em quatro cenários.
@@ -45,9 +45,9 @@ Projeto-Final-de-Banco-de-Dados-/
 
 ## Como executar
 
-### Parte 1: Banco de Dados (MySQL 8.0 + MySQL Workbench)
+### Parte 1: Banco de Dados (MySQL Workbench)
 
-1. No Workbench, abra (**File → Open SQL Script**) e execute com o raio ⚡, **nesta ordem**:
+1. No Workbench, abra e execute com o raio, **nesta ordem**:
    `01_carga_sem_arquivo.sql` → `02_diagnostico.sql` → `03_limpeza.sql` →
    `04_integracao.sql` → `05_reducao.sql` → `06_validacao.sql`.
 2. Confira: o `01` termina com **891 / 418 / 418** linhas e o `06` mostra **OK** na coluna `resultado`.
@@ -62,7 +62,7 @@ O Colab roda nos servidores do Google e não acessa o MySQL local, então a saí
 
 ### Parte 2: Python (Google Colab)
 
-1. Em [colab.research.google.com](https://colab.research.google.com): **Arquivo → Fazer upload de notebook** →
+1. Em [colab.research.google.com](https://colab.research.google.com): **Fazer upload de notebook** →
    `02_python_preprocessamento_colab.ipynb`.
 2. No ícone de pasta da barra lateral, envie `passageiros_modelo.csv`, `data/train.csv` e `data/gender_submission.csv`.
 3. **Ambiente de execução → Executar tudo**. As figuras e o `submissao.csv` são gerados ao final.
@@ -79,7 +79,7 @@ O Colab roda nos servidores do Google e não acessa o MySQL local, então a saí
 
 ## Resultados obtidos
 
-Mesmo classificador (regressão logística) em quatro cenários, com validação cruzada estratificada
+Mesmo classificador em quatro cenários, com validação cruzada estratificada
 de 5 partes repetida 10 vezes (50 avaliações por cenário).
 
 | Cenário | Atributos | AUC-ROC | Acurácia |
